@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+     height: 90px;
+    background: #19261a;
+   
+   
+}
+header div {
+    width: 60%;
+    font-size: 50px;
+}
+header div img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    margin-top: 15px;
+    margin-left: 50px;
+}
+header nav ul {
+    display: flex;
+   
+
+}
+header nav ul li a{
+    margin: 70px;
+    font-size: 30px;
+      text-decoration: none;
+      color: white;
+}
+.top{
+width: 100%;
+height: 300px;
+display: flex;
+flex-direction:column;
+justify-content: center;
+align-items: center;
+background: #39553a;
+line-height: 50px;
+
+}
+main .top h1{
+    font-size: 50px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    color: white;
+}
+main .top p{
+    font-size: 15px;
+    font-weight: 100;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+main .top button{
+    height: 50px;
+    width: 220px;
+    border-radius: 12px;
+    border: none;
+    background: #141e19;
+    color: azure;
+    font-size: 35px;
+    font-weight: 900;
+    font-family: 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.middle{
+    height: 700px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.middle .middle1{
+    height: 300px;
+    width: 100%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.middle .middle1 h1{
+    font-size: 50px;
+    font-weight: 1000;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.middle .middle2{
+    height: 700px;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+   
+
+
+}
+.middle .middle2 .card{
+    height: 400px;
+    width: 300px;
+    background: #acbaad;
+    border-radius: 20px;
+  box-shadow: 7px 9px 10px 5px rgb(139, 169, 139);
+     display: flex;
+     flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    line-height: 40px;
+}
+.middle .middle2 .card img{
+    height: 200px;
+    width: 300px;
+   
+    border-radius: 50px;
+   
+
+}
+.middle .middle2 .card h3{
+    font-size: 30px;
+    font-weight: 500;
+    font-family: "Times New Roman", Times, Baskerville, Georgia, serif;
+
+}
+.middle .middle2 .card p{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: serif;
+
+}
+.middle .middle2 .card button{
+    height: 40px;
+    width: 200px;
+    border-radius: 12px;
+    background: #4c6f5e;
+    color: white;
+    font-size: 20px;
+    font-family: serif;
+    font-weight: 600;
+    border: none;
+}
+footer{
+    height: 100px;
+    width: 100%;
+    background:#19261a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width:320px) and (max-width:1000px) {
+  header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+     height: 90px;
+    background: #19261a;
+   
+    
+}
+header div {
+    width: 60%;
+}
+header div img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+header nav ul {
+    display: flex;
+   
+
+}
+header nav ul li a{
+    margin: 20px;
+    font-size: 25px;
+      text-decoration: none;
+      color: white;
+}
+.top{
+width: 100%;
+height: 400px;
+display: flex;
+flex-direction:column;
+justify-content: center;
+align-items: center;
+background: #39553a;
+line-height: 50px;
+
+}
+main .top h1{
+    font-size: 50px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    color: white;
+}
+main .top p{
+    font-size: 20px;
+    font-weight: 100;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+main .top button{
+    height: 50px;
+    width: 220px;
+    border-radius: 12px;
+    border: none;
+    background: #141e19;
+    color: azure;
+    font-size: 35px;
+    font-weight: 900;
+    font-family: 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.middle{
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.middle .middle1{
+    height: auto;
+    width: 100%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.middle .middle1 h1{
+    margin: 20px;
+}
+.middle .middle2{
+    height: auto;
+    width: 100%;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+    align-items: center;
+    gap: 30px;
+   
+
+
+}
+
+footer{
+    margin-top: 50px;
+   
+}  
+}
